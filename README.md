@@ -1,4 +1,4 @@
-# nocher-ccgrid
+# nocher-v2
 By reifying the Capsule across geo-distributed sites, Nocher lays a foundation for application-centric distributed systems on the Computing Continuum.
 
 The Computing Continuum paradigm promises a unified environment over geo-distributed, heterogeneous and volatile systems. Existing solutions remain resource-centric: they federate sites and scatter workloads over a pre-existing topology, so lifecycle management cost grows with the Continuum's scale, not the application's needs.
